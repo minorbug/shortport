@@ -1,0 +1,10 @@
+build/
+app/build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+mockup/*.png
+mockup/.playwright-mcp/
+.playwright-mcp/
